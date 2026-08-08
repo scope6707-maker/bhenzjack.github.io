@@ -1,69 +1,179 @@
 <!DOCTYPE html>
-<html lang="ceb">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BEN JACK | IT Specialist</title>
+  <title>Juan Dela Cruz | Portfolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <style>
-    body { font-family: 'Segoe UI', sans-serif; }
-    .hero { background: linear-gradient(135deg, #1e3a8a, #3b82f6); }
+    html { scroll-behavior: smooth; }
+    .nav-link:hover { color: #60a5fa; }
+    .active { color: #60a5fa !important; }
   </style>
 </head>
 <body class="bg-gray-900 text-white">
 
-  <!-- Hero -->
-  <section class="hero min-h-screen flex items-center justify-center text-center px-6">
-    <div>
-      <img src="https://via.placeholder.com/150" alt="Profile" class="w-40 h-40 mx-auto rounded-full border-4 border-white mb-6">
-      <h1 class="text-5xl font-bold mb-2">BEN JACK</h1>
-      <p class="text-2xl text-blue-300 mb-6">Full Stack Web Developer</p>
-      <p class="text-lg mb-8 max-w-md mx-auto">Cebu, Philippines | Passionate sa paghimo og modern ug functional websites</p>
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-sm z-50 border-b border-gray-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#home" class="text-xl font-bold text-blue-400">JD</a>
       
-      <a href="#" class="bg-white text-blue-900 px-8 py-3 rounded-full font-semibold hover:bg-gray-200 transition">
-        Download CV
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-800 px-6 py-4 space-y-4">
+      <a href="#home" class="block nav-link">Home</a>
+      <a href="#about" class="block nav-link">About</a>
+      <a href="#skills" class="block nav-link">Skills</a>
+      <a href="#projects" class="block nav-link">Projects</a>
+      <a href="#contact" class="block nav-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Home / Hero -->
+  <section id="home" class="min-h-screen flex items-center justify-center text-center px-6 pt-20">
+    <div>
+      <img src="https://via.placeholder.com/160" alt="Profile" class="w-40 h-40 mx-auto rounded-full border-4 border-blue-500 mb-6 object-cover">
+      <h1 class="text-4xl md:text-5xl font-bold mb-3">Juan Dela Cruz</h1>
+      <p class="text-xl text-blue-400 mb-4">Full Stack Web Developer</p>
+      <p class="text-gray-400 mb-8 max-w-md mx-auto">Cebu, Philippines • Passionate sa paghimo og modern websites</p>
+      <a href="#contact" class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-full font-medium transition">
+        Contact Me
       </a>
     </div>
   </section>
 
   <!-- About -->
-  <section class="py-20 px-6 max-w-4xl mx-auto">
-    <h2 class="text-3xl font-bold mb-8 text-center">About Me</h2>
-    <p class="text-gray-300 text-lg leading-relaxed text-center">
-      Bag-o pa ko sa field pero grabe ko ka-passionate sa coding. 
-      Natun-an nako ang HTML, CSS, JavaScript, ug basic backend. 
-      Gusto nako magtabang sa mga business nga mag-online ug mag-grow.
-    </p>
+  <section id="about" class="py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-8">About Me</h2>
+      <p class="text-gray-300 text-lg leading-relaxed">
+        Bag-o pa ko sa web development pero grabe ko ka-passionate. 
+        Natun-an nako ang HTML, CSS, JavaScript ug basic backend. 
+        Gusto nako magtabang sa mga business nga mag-online ug mag-grow.
+      </p>
+    </div>
   </section>
 
   <!-- Skills -->
-  <section class="bg-gray-800 py-20 px-6">
+  <section id="skills" class="py-20 px-6 bg-gray-800/50">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold mb-10 text-center">Skills</h2>
-      <div class="grid grid-cols-3 md:grid-cols-6 gap-6 text-center">
-        <div><i class="fab fa-html5 text-5xl text-orange-500"></i><p class="mt-2">HTML</p></div>
-        <div><i class="fab fa-css3-alt text-5xl text-blue-500"></i><p class="mt-2">CSS</p></div>
-        <div><i class="fab fa-js text-5xl text-yellow-400"></i><p class="mt-2">JavaScript</p></div>
-        <div><i class="fab fa-react text-5xl text-cyan-400"></i><p class="mt-2">React</p></div>
-        <div><i class="fab fa-node-js text-5xl text-green-500"></i><p class="mt-2">Node.js</p></div>
-        <div><i class="fas fa-database text-5xl text-purple-500"></i><p class="mt-2">MongoDB</p></div>
+      <h2 class="text-3xl font-bold mb-12 text-center">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-8 text-center">
+        <div class="p-6 bg-gray-800 rounded-xl">
+          <i class="fab fa-html5 text-5xl text-orange-500 mb-3"></i>
+          <p>HTML</p>
+        </div>
+        <div class="p-6 bg-gray-800 rounded-xl">
+          <i class="fab fa-css3-alt text-5xl text-blue-500 mb-3"></i>
+          <p>CSS</p>
+        </div>
+        <div class="p-6 bg-gray-800 rounded-xl">
+          <i class="fab fa-js text-5xl text-yellow-400 mb-3"></i>
+          <p>JavaScript</p>
+        </div>
+        <div class="p-6 bg-gray-800 rounded-xl">
+          <i class="fab fa-react text-5xl text-cyan-400 mb-3"></i>
+          <p>React</p>
+        </div>
+        <div class="p-6 bg-gray-800 rounded-xl">
+          <i class="fab fa-node-js text-5xl text-green-500 mb-3"></i>
+          <p>Node.js</p>
+        </div>
+        <div class="p-6 bg-gray-800 rounded-xl">
+          <i class="fas fa-database text-5xl text-purple-500 mb-3"></i>
+          <p>MongoDB</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold mb-12 text-center">Projects</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        
+        <!-- Project 1 -->
+        <div class="bg-gray-800 rounded-xl overflow-hidden hover:scale-105 transition">
+          <div class="h-48 bg-gray-700 flex items-center justify-center">
+            <i class="fas fa-laptop-code text-5xl text-blue-400"></i>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Personal Portfolio</h3>
+            <p class="text-gray-400 mb-4">My personal website built with HTML, CSS & JavaScript.</p>
+            <a href="#" class="text-blue-400 hover:underline">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-gray-800 rounded-xl overflow-hidden hover:scale-105 transition">
+          <div class="h-48 bg-gray-700 flex items-center justify-center">
+            <i class="fas fa-shopping-cart text-5xl text-green-400"></i>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">E-commerce Demo</h3>
+            <p class="text-gray-400 mb-4">Simple online store layout (sample project).</p>
+            <a href="#" class="text-blue-400 hover:underline">View Project →</a>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
   <!-- Contact -->
-  <section class="py-20 px-6 text-center">
-    <h2 class="text-3xl font-bold mb-6">Kontaka Ko</h2>
-    <p class="text-gray-400 mb-8">Gusto ka magtrabaho uban nako? Message lang!</p>
-    <a href="mailto:your.email@gmail.com" class="bg-blue-600 px-8 py-4 rounded-full text-lg hover:bg-blue-700">
-      Send Email
-    </a>
+  <section id="contact" class="py-20 px-6 bg-gray-800/50">
+    <div class="max-w-xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+      <p class="text-gray-400 mb-8">Gusto ka magtrabaho uban nako? Message lang!</p>
+      
+      <div class="space-y-4">
+        <a href="mailto:your.email@gmail.com" class="block bg-blue-600 hover:bg-blue-700 py-3 rounded-lg transition">
+          <i class="fas fa-envelope mr-2"></i> your.email@gmail.com
+        </a>
+        <a href="https://github.com/imongusername" target="_blank" class="block bg-gray-700 hover:bg-gray-600 py-3 rounded-lg transition">
+          <i class="fab fa-github mr-2"></i> GitHub
+        </a>
+      </div>
+    </div>
   </section>
 
-  <footer class="text-center py-8 text-gray-500">
-    <p>© 2026 Benjie Pielago • Made with ❤️ ug Grok</p>
+  <!-- Footer -->
+  <footer class="text-center py-8 text-gray-500 text-sm">
+    © 2026 Juan Dela Cruz • Built with ❤️
   </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
 
 </body>
 </html>
